@@ -1,17 +1,31 @@
-Injury Report: 12/17/26 07:30 AM
+Injury Report: 12/17/26 05:00 PM
 GameDate GameTime Matchup Team PlayerName CurrentStatus Reason
-12/17/2026 07:00(ET) DAL@PHI DallasMavericks NOTYETSUBMITTED
+12/17/2026 07:00(ET) DAL@PHI DallasMavericks Biberovic,Tarik Out Injury/Illness-RightHeelBursitis
+deLarrea,Sergio Doubtful Injury/Illness-RightKneeSprain
+Howard,Jett Out Injury/Illness-RightKneeSprain
+Injury/Illness-LeftKneeInjury
+Irving,Kyrie Out
+Management
+Lawal,Tobi Questionable Injury/Illness-LeftAnkleSprain
+LivelyII,Dereck Out Injury/Illness-RightFootSurgery
+Martin,Caleb Available Injury/Illness-RightThumbSplint
+Injury/Illness-LeftFourthFinger
+Washington,P.J. Out
+Sprain
 Injury/Illness-LeftHamstringInjury
 Philadelphia76ers Brown,Jaylen Questionable
 Management
 Injury/Illness-RightAchillesTendon
 Hukporti,Ariel Out
 Rupture/Tear
-PhilonJr.,Labaron Questionable Injury/Illness-Illness
+PhilonJr.,Labaron Probable Injury/Illness-Illness
 Injury/Illness-LeftHamstringInjury
 Wade,Dean Questionable
 Management
+Walker,Jabari Questionable Injury/Illness-Illness
 POR@IND PortlandTrailBlazers Holiday,Jrue Doubtful Injury/Illness-LeftShoulderStrain
+Page1of8
+Injury Report: 12/17/26 05:00 PM
 Krejci,Vit Out Injury/Illness-LeftAnkleFracture
 Injury/Illness-RightCalfInjury
 Lillard,Damian Out
@@ -20,45 +34,164 @@ Injury/Illness-RightMeniscus
 Sharpe,Shaedon Out
 Surgery
 Yang,Hansen Out Injury/Illness-LeftAnkleSprain
-IndianaPacers NOTYETSUBMITTED
+ReturntoCompetition
+IndianaPacers Furphy,Johnny Out
+Reconditioning
+Injury/Illness-LeftHamstring
+Haliburton,Tyrese Out
+Tightness/Soreness
+Injury/Illness-Left5thMetatarsal
+Jackson,Quenton Out
+Fracture(JonesFracture)
+Injury/Illness-LeftHamstringInjury
+McConnell,T.J. Questionable
+Management
+Sheppard,Ben Out Injury/Illness-LeftMeniscusSurgery
 09:00(ET) ATL@DEN AtlantaHawks Castro,Rafael Doubtful GLeague-Two-Way
 Gueye,Mouhamed Out Injury/Illness-LeftFootFracture
 Johnson,Jalen Out Injury/Illness-LeftAnkleSprain
-Page1of3
-Injury Report: 12/17/26 07:30 AM
 McCollum,CJ Out Injury/Illness-LeftCalfStrain
 Newell,Asa Out Injury/Illness-LeftGreattoesurgery
 Injury/Illness-RightACLRepair/
 Veesaar,Henri Out
 Surgery
-DenverNuggets HolmesII,DaRon Out GLeague-OnAssignment
-Hopkins,Bryce Out GLeague-Two-Way
+Page2of8
+Injury Report: 12/17/26 05:00 PM
+DenverNuggets Dunn,Kris Out TradePending
+Hachimura,Rui Out TradePending
+HolmesII,DaRon Available GLeague-OnAssignment
+Hopkins,Bryce Available GLeague-Two-Way
+JonesJr.,Derrick Out TradePending
 Jones,Spencer Out Injury/Illness-LeftThumbSprain
 Whitmore,Cam Out GLeague-Two-Way
-12/18/2026 07:00(ET) GSW@TOR GoldenStateWarriors NOTYETSUBMITTED
-TorontoRaptors NOTYETSUBMITTED
-NYK@WAS NewYorkKnicks NOTYETSUBMITTED
-WashingtonWizards NOTYETSUBMITTED
+Injury/Illness-RightACLRepair/
+12/18/2026 07:00(ET) GSW@TOR GoldenStateWarriors ButlerIII,Jimmy Out
+Surgery
+Injury/Illness-RightElbow
+Curry,Stephen Questionable
+Inflammation/Soreness
+Injury/Illness-LeftAbdominalInjury
+Green,Draymond Questionable
+Management
+Melton,De'Anthony Questionable Injury/Illness-LeftKneeSoreness
+Injury/Illness-LeftPatellarTendon
+Moody,Moses Out
+Repair/Surgery
+Porzingis,Kristaps Out NotWithTeam
+Injury/Illness-RightKneeContusion
+TorontoRaptors Barnes,Scottie Out
+/BoneBruise
+Battle,Jamison Questionable Injury/Illness-LowBackTightness
+Bradley,Jaden Out GLeague-OnAssignment
+Page3of8
+Injury Report: 12/17/26 05:00 PM
+Jackson-Davis,Trayce Out Injury/Illness-LeftAnkleSprain
+Leonard,Kawhi Out Injury/Illness-LeftKneeSurgery
+McCullarJr.,Kevin Out GLeague-Two-Way
+Injury/Illness-LeftShin/Tibia
+Murray-Boyles,Collin Questionable
+Contusion
+NYK@WAS NewYorkKnicks Clarkson,Jordan Out Injury/Illness-RightPlantarFasciitis
+Diawara,Mohamed Out Injury/Illness-LeftCalfStrain
+McBride,Miles Out Injury/Illness-LeftAthleticPubalgia
+WashingtonWizards Champagnie,Justin Out Injury/Illness-RightFootSurgery
+Okpara,Felix Out GLeague-Two-Way
+Ukomadu,John Out GLeague-Two-Way
+Vukcevic,Tristan Out Injury/Illness-LeftHipImpingement
+Injury/Illness-LeftACLRepair/
+Watkins,Jamir Out
+Surgery
 OKC@CHA OklahomaCityThunder NOTYETSUBMITTED
 CharlotteHornets NOTYETSUBMITTED
-07:30(ET) CLE@DET ClevelandCavaliers NOTYETSUBMITTED
-DetroitPistons NOTYETSUBMITTED
-ORL@BKN OrlandoMagic NOTYETSUBMITTED
-BrooklynNets NOTYETSUBMITTED
-UTA@BOS UtahJazz NOTYETSUBMITTED
-Page2of3
-Injury Report: 12/17/26 07:30 AM
-BostonCeltics NOTYETSUBMITTED
-08:00(ET) CHI@SAS ChicagoBulls NOTYETSUBMITTED
+07:30(ET) CLE@DET ClevelandCavaliers Austin,Zack Out GLeague-Two-Way
+Diop,Khalifa Out GLeague-OnAssignment
+Injury/Illness-LowBackStress
+Tomlin,Nae'Qwan Out
+Reaction
+UdehJr.,Ernest Out GLeague-Two-Way
+Page4of8
+Injury Report: 12/17/26 05:00 PM
+Injury/Illness-RightKnee
+DetroitPistons Cunningham,Cade Out
+Tendinopathy
+Green,Javonte Doubtful Injury/Illness-LeftAdductorStrain
+Joe,Isaiah Questionable Injury/Illness-Illness
+Onyenso,Ugonna Out GLeague-Two-Way
+Injury/Illness-RightKnee
+Prince,Taurean Out
+Arthroscopy
+Reed,Paul Doubtful Injury/Illness-RightAnkleSprain
+Injury/Illness-RightHighAnkle
+ORL@BKN OrlandoMagic Banchero,Paolo Out
+Sprain
+Bitadze,Goga Available Injury/Illness-Facemask
+Injury/Illness-LeftKneeInjury
+Isaac,Jonathan Out
+Management
+Injury/Illness-LeftAnkleinjury
+Nelson,Izaiyah Out
+recovery
+Injury/Illness-RightPartiallytorn
+Penda,Noah Out
+hamstring
+Wagner,Franz Out Injury/Illness-LeftAnkleSprain
+BrooklynNets Jefferson,Joshua Out GLeague-OnAssignment
+Johnson,Chaney Out GLeague-Two-Way
+Powell,Drake Out GLeague-OnAssignment
+Saraf,Ben Out GLeague-OnAssignment
+Page5of8
+Injury Report: 12/17/26 05:00 PM
+Traore,Nolan Out Injury/Illness-RightHamstringStrain
+Injury/Illness-LeftKneeInjury
+Wagner,Moritz Probable
+Management
+UTA@BOS UtahJazz Aidoo,Jonas Out GLeague-Two-Way
+Bufkin,Kobe Out GLeague-Two-Way
+Green,Josh Out Injury/Illness-RightAnkleSprain
+Ingram,Harrison Out GLeague-Two-Way
+Peterson,Darryn Out Injury/Illness-RightAdductorStrain
+BostonCeltics Carter,Devin Out GLeague-Two-Way
+CenacJr.,Christopher Out GLeague-OnAssignment
+Mitchell,Dillon Out GLeague-Two-Way
+Pritchard,Payton Questionable PersonalReasons
+Scheierman,Baylor Questionable Rest
+Williams,Amari Out GLeague-Two-Way
+08:00(ET) CHI@SAS ChicagoBulls Awaka,Tobe Out GLeague-Two-Way
+Injury/Illness-LeftNeckStiffness/
+Essengue,Noa Probable
+Soreness
+Peterson,Drew Out GLeague-OnAssignment
+Sellers,Jaylin Out GLeague-Two-Way
+Swain,Dailyn Out GLeague-OnAssignment
+Page6of8
+Injury Report: 12/17/26 05:00 PM
+Injury/Illness-RightMetacarpal
+Wilson,Caleb Out
+Fracture
 SanAntonioSpurs NOTYETSUBMITTED
 HOU@MEM HoustonRockets NOTYETSUBMITTED
 MemphisGrizzlies NOTYETSUBMITTED
-LAC@MIA LAClippers NOTYETSUBMITTED
-MiamiHeat NOTYETSUBMITTED
+Injury/Illness-RightKneeInjury
+LAC@MIA LAClippers Beal,Bradley Out
+Management
+Gordon,Aaron Out NotWithTeam
+Injury/Illness-LeftRotatorCuff
+Miller,Jordan Out
+Surgery
+Nnaji,Zeke Out NotWithTeam
+MiamiHeat Larsson,Pelle Available Injury/Illness-LeftAnkleSprain
 LAL@MIN LosAngelesLakers NOTYETSUBMITTED
 MinnesotaTimberwolves NOTYETSUBMITTED
 PHX@MIL PhoenixSuns NOTYETSUBMITTED
 MilwaukeeBucks NOTYETSUBMITTED
 SAC@NOP SacramentoKings NOTYETSUBMITTED
-NewOrleansPelicans NOTYETSUBMITTED
-Page3of3
+NewOrleansPelicans Dia,Malik Out GLeague-Two-Way
+Johnson,AJ Out GLeague-OnAssignment
+Mathurin,Bennedict Out Injury/Illness-LeftPlantarFasciitis
+Page7of8
+Injury Report: 12/17/26 05:00 PM
+Matkovic,Karlo Out Injury/Illness-LeftAchillesTendinitis
+McGowens,Bryce Questionable Injury/Illness-Flu-LikeSymptoms
+PierreJr.,Jaron Out GLeague-Two-Way
+Reese,Julian Out GLeague-Two-Way
+Page8of8
